@@ -1,0 +1,1 @@
+![Gestores NoSQL](https://github.com/PlataformasWeb-P-AA2021/consulta1bim-ricardoifc/blob/main/infografia.png)
